@@ -13,7 +13,7 @@ function Home() {
     <div>
       <header className="header">
         <div className="header-content">
-          <Link to="/" className="logo">Voice of a Woman</Link>
+          <Link to="/" className="logo">Voice of a Woman Stop Killing Women</Link>
           <nav className="nav-links">
             <Link to="/" className="nav-link">Home</Link>
             <Link to="/report" className="nav-link">Report</Link>
