@@ -16,11 +16,7 @@ export const SocketProvider = ({ children }) => {
   const [isConnected, setIsConnected] = useState(false)
 
   useEffect(() => {
-    // Use Render backend URL for production, localhost for development
-    const socketUrl = window.location.hostname === 'localhost' 
-      ? 'http://localhost:5000' 
-      : 'https://voice-of-a-woman-backend.onrender.com'
-    
+    const socketUrl = import.meta.env.VITE_SOCKET_URL || 'http://localhost:5000'
     const socketInstance = io(socketUrl, {
       transports: ['websocket', 'polling']
     })
