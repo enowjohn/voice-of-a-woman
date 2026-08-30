@@ -6,6 +6,7 @@ import CoachDashboard from './pages/CoachDashboard'
 import Chat from './pages/Chat'
 import ConferenceRoom from './pages/ConferenceRoom'
 import EvidenceUpload from './pages/EvidenceUpload'
+import InstantMessaging from './pages/InstantMessaging'
 import NotificationBar from './components/NotificationBar'
 import './index.css'
 
@@ -22,6 +23,7 @@ function App() {
             <Route path="/chat/:roomId" element={<Chat />} />
             <Route path="/conference" element={<ConferenceRoom />} />
             <Route path="/evidence" element={<EvidenceUpload />} />
+            <Route path="/instant-messaging" element={<InstantMessaging />} />
           </Routes>
         </div>
       </Router>

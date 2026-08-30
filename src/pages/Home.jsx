@@ -19,6 +19,7 @@ function Home() {
             <Link to="/report" className="nav-link">Report</Link>
             <Link to="/dashboard" className="nav-link">Dashboard</Link>
             <Link to="/conference" className="nav-link">Conference</Link>
+            <Link to="/instant-messaging" className="nav-link">Instant Messaging</Link>
             <Link to="/evidence" className="nav-link">Evidence</Link>
           </nav>
         </div>
@@ -45,6 +46,9 @@ function Home() {
             </Link>
             <Link to="/conference" className="button button-primary">
               Join Conference
+            </Link>
+            <Link to="/instant-messaging" className="button button-primary">
+              Instant Messaging
             </Link>
             <Link to="/evidence" className="button button-secondary">
               Upload Evidence
@@ -112,6 +116,44 @@ function Home() {
 
         <div className="card">
           <img 
+            src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=800&h=200&fit=crop" 
+            alt="Instant messaging" 
+            className="section-image"
+          />
+          <h2 style={{ color: '#2c3e50', marginBottom: '16px' }}>📱 Instant Messaging</h2>
+          <p style={{ marginBottom: '16px', color: '#666', lineHeight: '1.6' }}>
+            Send instant messages via SMS and Email to connect with support persons anywhere in the world.
+            Get fast responses when you need help the most.
+          </p>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: '16px', marginBottom: '16px' }}>
+            <div style={{ padding: '16px', background: '#f8f9fa', borderRadius: '6px' }}>
+              <div style={{ fontSize: '24px', marginBottom: '8px' }}>📱</div>
+              <h4 style={{ color: '#2c3e50', marginBottom: '4px' }}>SMS Messaging</h4>
+              <p style={{ fontSize: '12px', color: '#666' }}>Direct text messages</p>
+            </div>
+            <div style={{ padding: '16px', background: '#f8f9fa', borderRadius: '6px' }}>
+              <div style={{ fontSize: '24px', marginBottom: '8px' }}>📧</div>
+              <h4 style={{ color: '#2c3e50', marginBottom: '4px' }}>Email Messaging</h4>
+              <p style={{ fontSize: '12px', color: '#666' }}>Email notifications</p>
+            </div>
+            <div style={{ padding: '16px', background: '#f8f9fa', borderRadius: '6px' }}>
+              <div style={{ fontSize: '24px', marginBottom: '8px' }}>⚡</div>
+              <h4 style={{ color: '#2c3e50', marginBottom: '4px' }}>Instant Delivery</h4>
+              <p style={{ fontSize: '12px', color: '#666' }}>Real-time messaging</p>
+            </div>
+            <div style={{ padding: '16px', background: '#f8f9fa', borderRadius: '6px' }}>
+              <div style={{ fontSize: '24px', marginBottom: '8px' }}>🌍</div>
+              <h4 style={{ color: '#2c3e50', marginBottom: '4' }}>Global Reach</h4>
+              <p style={{ fontSize: '12px', color: '#666' }}>Connect worldwide</p>
+            </div>
+          </div>
+          <Link to="/instant-messaging" className="button button-primary" style={{ width: '100%' }}>
+            Send Instant Message
+          </Link>
+        </div>
+
+        <div className="card">
+          <img 
             src="https://images.unsplash.com/photo-1555664424-778a69032054?w=800&h=200&fit=crop" 
             alt="Evidence documentation" 
             className="section-image"
@@ -134,7 +176,7 @@ function Home() {
             </div>
             <div style={{ padding: '16px', background: '#f8f9fa', borderRadius: '6px' }}>
               <div style={{ fontSize: '24px', marginBottom: '8px' }}>🔒</div>
-              <h4 style={{ color: '#2c3e50', marginBottom: '4px' }}>Encrypted</h4>
+              <h4 style={{ color: '#2c3e50', marginBottom: '4' }}>Encrypted</h4>
               <p style={{ fontSize: '12px', color: '#666' }}>Secure file storage</p>
             </div>
             <div style={{ padding: '16px', background: '#f8f9fa', borderRadius: '6px' }}>

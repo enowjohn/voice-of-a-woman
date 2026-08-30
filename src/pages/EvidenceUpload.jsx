@@ -93,6 +93,7 @@ function EvidenceUpload() {
             <Link to="/report" className="nav-link">Report</Link>
             <Link to="/dashboard" className="nav-link">Dashboard</Link>
             <Link to="/conference" className="nav-link">Conference</Link>
+            <Link to="/instant-messaging" className="nav-link">Instant Messaging</Link>
             <Link to="/evidence" className="nav-link">Evidence</Link>
           </nav>
         </div>
