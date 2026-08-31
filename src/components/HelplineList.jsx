@@ -1,5 +1,6 @@
 import { useState, useEffect } from 'react'
 import axios from 'axios'
+import { API_URL } from '../utils/api'
 
 function HelplineList({ country }) {
   const [helplines, setHelplines] = useState([])
@@ -11,7 +12,7 @@ function HelplineList({ country }) {
 
   const fetchHelplines = async () => {
     try {
-      const response = await axios.get('/api/helplines')
+      const response = await axios.get(`${API_URL}/api/helplines`)
       setHelplines(response.data)
     } catch (error) {
       console.error('Error fetching helplines:', error)

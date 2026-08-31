@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { useNavigate, Link } from 'react-router-dom'
 import axios from 'axios'
+import { API_URL } from '../utils/api'
 
 function ReportForm() {
   const navigate = useNavigate()
@@ -27,7 +28,7 @@ function ReportForm() {
     setError('')
 
     try {
-      const response = await axios.post('/api/reports', formData)
+      const response = await axios.post(`${API_URL}/api/reports`, formData)
       setSuccess(true)
       
       // Create a chat room for this report

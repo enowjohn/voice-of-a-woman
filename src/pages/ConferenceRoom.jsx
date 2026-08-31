@@ -2,6 +2,7 @@ import { useState, useEffect, useRef } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import { useSocket } from '../utils/SocketContext'
 import axios from 'axios'
+import { API_URL } from '../utils/api'
 
 function ConferenceRoom() {
   const { meetingId } = useParams()

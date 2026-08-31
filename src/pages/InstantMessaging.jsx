@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import axios from 'axios'
+import { API_URL } from '../utils/api'
 
 function InstantMessaging() {
   const [message, setMessage] = useState('')
@@ -25,7 +26,7 @@ function InstantMessaging() {
           setSending(false)
           return
         }
-        result = await axios.post('/api/external-messaging/sms', {
+        result = await axios.post(`${API_URL}/api/external-messaging/sms`, {
           to: recipientPhone,
           message: message
         })
@@ -37,7 +38,7 @@ function InstantMessaging() {
           setSending(false)
           return
         }
-        result = await axios.post('/api/external-messaging/email', {
+        result = await axios.post(`${API_URL}/api/external-messaging/email`, {
           to: recipientEmail,
           subject: 'Voice of a Woman - New Message',
           text: message

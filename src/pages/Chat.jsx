@@ -3,6 +3,7 @@ import { useParams, Link } from 'react-router-dom'
 import { useSocket } from '../utils/SocketContext'
 import axios from 'axios'
 import VoiceRecorder from '../components/VoiceRecorder'
+import { API_URL } from '../utils/api'
 
 function Chat() {
   const { roomId } = useParams()
@@ -37,7 +38,7 @@ function Chat() {
 
   const fetchMessages = async () => {
     try {
-      const response = await axios.get(`/api/messages/${roomId}`)
+      const response = await axios.get(`${API_URL}/api/messages/${roomId}`)
       setMessages(response.data)
     } catch (error) {
       console.error('Error fetching messages:', error)
@@ -62,7 +63,7 @@ function Chat() {
 
     try {
       // Save to database
-      await axios.post('/api/messages', messageData)
+      await axios.post(`${API_URL}/api/messages`, messageData)
       
       // Send via socket
       sendMessage(messageData)
@@ -85,7 +86,7 @@ function Chat() {
       formData.append('senderName', user.name)
 
       // Upload to server
-      const response = await axios.post('/api/messages/voice', formData, {
+      const response = await axios.post(`${API_URL}/api/messages/voice`, formData, {
         headers: { 'Content-Type': 'multipart/form-data' }
       })
 

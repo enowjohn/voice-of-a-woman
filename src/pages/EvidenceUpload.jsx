@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import axios from 'axios'
+import { API_URL } from '../utils/api'
 
 function EvidenceUpload() {
   const [reportId, setReportId] = useState('')
@@ -65,7 +66,7 @@ function EvidenceUpload() {
       formData.append('reportId', reportId)
       formData.append('description', description)
 
-      const response = await axios.post('/api/evidence', formData, {
+      const response = await axios.post(`${API_URL}/api/evidence`, formData, {
         headers: { 'Content-Type': 'multipart/form-data' }
       })
 
