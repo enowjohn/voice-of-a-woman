@@ -1,6 +1,7 @@
 import { useState, useEffect } from 'react'
 import { Link } from 'react-router-dom'
 import axios from 'axios'
+import { API_URL } from '../utils/api'
 
 function CoachDashboard() {
   const [reports, setReports] = useState([])
@@ -13,7 +14,7 @@ function CoachDashboard() {
 
   const fetchReports = async () => {
     try {
-      const response = await axios.get('/api/reports')
+      const response = await axios.get(`${API_URL}/api/reports`)
       setReports(response.data)
     } catch (error) {
       console.error('Error fetching reports:', error)
@@ -24,7 +25,7 @@ function CoachDashboard() {
 
   const updateReportStatus = async (reportId, status) => {
     try {
-      await axios.patch(`/api/reports/${reportId}`, { status })
+      await axios.patch(`${API_URL}/api/reports/${reportId}`, { status })
       fetchReports()
     } catch (error) {
       console.error('Error updating report:', error)
@@ -56,6 +57,7 @@ function CoachDashboard() {
               <Link to="/report" className="nav-link">Report</Link>
               <Link to="/dashboard" className="nav-link">Dashboard</Link>
               <Link to="/conference" className="nav-link">Conference</Link>
+              <Link to="/instant-messaging" className="nav-link">Instant Messaging</Link>
               <Link to="/evidence" className="nav-link">Evidence</Link>
             </nav>
           </div>

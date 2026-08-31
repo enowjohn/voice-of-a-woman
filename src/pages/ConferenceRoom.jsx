@@ -2,6 +2,7 @@ import { useState, useEffect, useRef } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import { useSocket } from '../utils/SocketContext'
 import axios from 'axios'
+import { API_URL } from '../utils/api'
 
 function ConferenceRoom() {
   const { meetingId } = useParams()
@@ -306,6 +307,7 @@ function ConferenceRoom() {
             <Link to="/report" className="nav-link">Report</Link>
             <Link to="/dashboard" className="nav-link">Dashboard</Link>
             <Link to="/conference" className="nav-link">Conference</Link>
+            <Link to="/instant-messaging" className="nav-link">Instant Messaging</Link>
             <Link to="/evidence" className="nav-link">Evidence</Link>
           </nav>
         </div>

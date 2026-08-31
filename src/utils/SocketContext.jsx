@@ -1,5 +1,6 @@
 import { createContext, useContext, useState, useEffect } from 'react'
 import { io } from 'socket.io-client'
+import { SOCKET_URL } from './api'
 
 const SocketContext = createContext()
 
@@ -16,7 +17,7 @@ export const SocketProvider = ({ children }) => {
   const [isConnected, setIsConnected] = useState(false)
 
   useEffect(() => {
-    const socketInstance = io('http://localhost:5000', {
+    const socketInstance = io(SOCKET_URL, {
       transports: ['websocket', 'polling']
     })
 
